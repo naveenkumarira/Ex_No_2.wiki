@@ -12,3 +12,6 @@ things to remember:
 1. To set values to spinner(drop-down list for gender), We need to declare the **string-array** from **string.xml** file and set the entry on xml file. 
 File path: Ex_No_2/app/src/main/res/values/string.xml
 [Click here to get the string.xml file](https://github.com/naveenkumarira/Ex_No_2/blob/master/app/src/main/res/values/strings.xml)
+
+Output:
+![Output](https://github.com/naveenkumarira/Ex_No_2/blob/master/SCREENSHOT/Screenshot%202021-09-07%20at%2012.17.38%20PM.png)
